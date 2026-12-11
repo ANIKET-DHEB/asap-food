@@ -1,0 +1,369 @@
+
+/* =================================
+   PREMIUM ASAP FOOD HEADER
+================================= */
+
+.site-header {
+  width: 100%;
+  height: 92px;
+  background: #ffffff;
+  border-bottom: 1px solid #edf1e9;
+  border-top: 3px solid #16803c;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  box-shadow: 0 5px 22px rgba(25, 70, 35, 0.045);
+}
+
+.header-container {
+  max-width: 1400px;
+  height: 100%;
+  margin: auto;
+  padding: 0 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+/* =================================
+   BRAND LOGO
+================================= */
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logo-image {
+  width: 70px;
+  height: 70px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #ffffff;
+
+  border: 2px solid #e7f1e7;
+  box-shadow: 0 5px 16px rgba(22, 128, 60, 0.12);
+
+  transition: all 0.35s ease;
+}
+
+.logo-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  clip-path: circle(49%);
+  transition: transform 0.4s ease;
+}
+
+.brand-logo:hover .logo-image {
+  border-color: #16803c;
+  box-shadow: 0 6px 20px rgba(22, 128, 60, 0.20);
+}
+
+.brand-logo:hover img {
+  transform: scale(1.08);
+}
+
+.brand-name {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.brand-name strong {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #167b3b;
+}
+
+.brand-name span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+  color: #51419a;
+}
+
+
+/* =================================
+   RIGHT SIDE
+================================= */
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+
+/* =================================
+   NAVIGATION
+================================= */
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.nav-menu a {
+  position: relative;
+  padding: 12px 15px;
+
+  color: #303a32;
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+/* Hover background */
+
+.nav-menu a:hover {
+  color: #16803c;
+  background: #f0f7ef;
+}
+
+/* Animated underline */
+
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  left: 15px;
+  right: 15px;
+  bottom: 6px;
+
+  height: 2px;
+  background: #16803c;
+  border-radius: 5px;
+
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+  transform: scaleX(1);
+}
+
+
+/* =================================
+   AUTH BUTTON
+================================= */
+
+.auth-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px 21px;
+
+  background: linear-gradient(135deg, #16803c, #0e6d32);
+  color: #ffffff;
+
+  border: 1px solid transparent;
+  border-radius: 12px;
+
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+
+  box-shadow: 0 5px 14px rgba(22, 128, 60, 0.16);
+
+  transition: all 0.3s ease;
+}
+
+.auth-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+}
+
+.auth-arrow {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.auth-btn:hover {
+  background: linear-gradient(135deg, #0e6d32, #095326);
+  box-shadow: 0 8px 20px rgba(22, 128, 60, 0.25);
+  transform: translateY(-2px);
+}
+
+.auth-btn:hover .auth-arrow {
+  transform: translateX(4px);
+}
+
+
+/* =================================
+   MOBILE TOGGLE
+================================= */
+
+.menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  border: 1px solid #e1eee1;
+  border-radius: 10px;
+
+  background: #f0f7ef;
+  color: #16803c;
+
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.menu-toggle:hover {
+  background: #16803c;
+  color: #ffffff;
+}
+
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 1050px) {
+  .header-container {
+    padding: 0 25px;
+  }
+
+  .header-right {
+    gap: 12px;
+  }
+
+  .nav-menu {
+    gap: 2px;
+  }
+
+  .nav-menu a {
+    padding: 11px 10px;
+    font-size: 13px;
+  }
+
+  .brand-name strong {
+    font-size: 16px;
+  }
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 760px) {
+  .site-header {
+    height: 76px;
+  }
+
+  .header-container {
+    padding: 0 18px;
+  }
+
+  .logo-image {
+    width: 55px;
+    height: 55px;
+  }
+
+  .brand-name strong {
+    font-size: 15px;
+  }
+
+  .brand-name span {
+    font-size: 9px;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .header-right {
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+
+    padding: 20px;
+
+    background: #ffffff;
+    border-top: 1px solid #edf0e9;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+
+    transition: all 0.3s ease;
+  }
+
+  .header-right.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+  }
+
+  .nav-menu a {
+    padding: 13px 15px;
+    font-size: 14px;
+  }
+
+  .nav-menu a::after {
+    display: none;
+  }
+
+  .auth-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 14px;
+  }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .brand-logo {
+    gap: 8px;
+  }
+
+  .brand-name strong {
+    font-size: 13px;
+  }
+
+  .brand-name span {
+    letter-spacing: 2.5px;
+  }
+
+  .logo-image {
+    width: 48px;
+    height: 48px;
+  }
+}

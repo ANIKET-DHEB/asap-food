@@ -1,0 +1,40 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: #ffffff;
+  color: #263449;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Brand colours */
+
+:root {
+  --primary-blue: #159BD2;
+  --primary-green: #08A96B;
+  --primary-purple: #51419A;
+  --dark-text: #263449;
+  --light-bg: #F5FAFD;
+}
